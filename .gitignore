@@ -1,0 +1,19 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+.venv/
+.env
+db.sqlite3
+media/
+staticfiles/
+EOF 
+
+
+
+
+
+
+
+cat > README.md <<'EOF'
+# Pet Pathfinder
+Django-powered navigation tool for CFB Petawawa.
